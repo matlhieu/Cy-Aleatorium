@@ -57,7 +57,9 @@ Aleatorium: main.o Jeu.o creationmap.o deplacement.o detecterdeplacement.o intro
             trouvelemouton.o boss.o batum.o
 	$(CC) $^ -o $@ -lncurses
 
+.PHONY: all effacer
+
 effacer:
-	rm main.o Jeu.o creationmap.o deplacement.o detecterdeplacement.o intro.o \
+	rm -f main.o Jeu.o creationmap.o deplacement.o detecterdeplacement.o intro.o \
             menu.o minijeux.o outils.o param.o pomme.o qpg.o rapidos.o sauvegarde.o \
             trouvelemouton.o boss.o batum.o Aleatorium
