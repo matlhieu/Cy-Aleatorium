@@ -27,7 +27,7 @@ make
 
 ```sh
 cd windows
-gcc main.c -o Aleatorium.exe
+gcc -std=gnu17 main.c -o Aleatorium.exe
 ```
 
 Le code utilise des fonctions imbriquées, une extension propre à GCC : il ne compile pas avec Clang ni MSVC.
